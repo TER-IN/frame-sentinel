@@ -1,0 +1,49 @@
+# Virtual environments and local environment variables
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+
+# Generated detector output and local projects
+framesentinel_output/
+*_framesentinel/
+*.framesentinel.json
+
+# Logs, temporary files, and crash dumps
+*.log
+*.tmp
+*.temp
+core
+core.*
+
+# IDE and OS metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local Codex workspace metadata
+.agents/
+.codex/
